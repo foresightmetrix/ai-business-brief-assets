@@ -26,6 +26,11 @@ stills/2026-11/autor-expertise-ai-still.jpg
 stills/2026-11/investing-smarter-with-ai-thumb.jpg
 stills/2026-11/ai-marketing-playbook-thumb.jpg
 stills/2026-11/solving-hard-problems-with-ai-thumb.jpg
+stills/2026-12/ai-once-automate-forever-still.jpg
+stills/2026-12/your-expertise-on-repeat-still.jpg
+stills/2026-12/lecun-semafor-still.jpg
+stills/2026-12/ai-once-automate-forever-thumb.jpg
+stills/2026-12/your-expertise-on-repeat-thumb.jpg
 ```
 
 Renaming, moving, re-pointing, or deleting any of them breaks images in mail people
