@@ -31,6 +31,7 @@ stills/2026-12/your-expertise-on-repeat-still.jpg
 stills/2026-12/lecun-semafor-still.jpg
 stills/2026-12/ai-once-automate-forever-thumb.jpg
 stills/2026-12/your-expertise-on-repeat-thumb.jpg
+stills/2026-12/holiday-wreath-icon.jpg
 ```
 
 Renaming, moving, re-pointing, or deleting any of them breaks images in mail people
