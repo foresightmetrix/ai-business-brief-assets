@@ -47,6 +47,7 @@ These are hot-linked from live Canvas course pages. Same rule: add, never modify
 
 ```
 banners/mde-ai-canvas-dark-v1.webp
+banners/mde-ai-canvas-dark-v2.webp
 ```
 
 ## Naming, for everything new
