@@ -41,6 +41,14 @@ not going to be re-fetched from a corrected path.
 **Do not touch them.** They stay exactly where they are, permanently, even though new
 files follow a different convention. Add; never modify.
 
+## Also used by Canvas
+
+These are hot-linked from live Canvas course pages. Same rule: add, never modify.
+
+```
+banners/mde-ai-canvas-dark-v1.webp
+```
+
 ## Naming, for everything new
 
 | What | Path |
